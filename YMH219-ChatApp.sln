@@ -1,0 +1,34 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ChatApp", "src\ChatApp\ChatApp.csproj", "{AACE76D2-AFB2-4F54-A302-F330518D9CEB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ChatApp.Core", "src\ChatApp.Core\ChatApp.Core.csproj", "{ABD79595-8D55-43AB-A9B0-F6AEEC7794E4}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ChatApp.Tests", "tests\ChatApp.Tests\ChatApp.Tests.csproj", "{34D44615-E448-4E53-8014-EFC77BA501AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AACE76D2-AFB2-4F54-A302-F330518D9CEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AACE76D2-AFB2-4F54-A302-F330518D9CEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AACE76D2-AFB2-4F54-A302-F330518D9CEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AACE76D2-AFB2-4F54-A302-F330518D9CEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABD79595-8D55-43AB-A9B0-F6AEEC7794E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABD79595-8D55-43AB-A9B0-F6AEEC7794E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABD79595-8D55-43AB-A9B0-F6AEEC7794E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABD79595-8D55-43AB-A9B0-F6AEEC7794E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34D44615-E448-4E53-8014-EFC77BA501AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34D44615-E448-4E53-8014-EFC77BA501AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34D44615-E448-4E53-8014-EFC77BA501AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34D44615-E448-4E53-8014-EFC77BA501AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
